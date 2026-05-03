@@ -1,0 +1,6 @@
+tag,nome,fabricante,modelo,potencia_kw,tensao_nominal_v,corrente_nominal_a,rpm_nominal,localizacao,data_instalacao
+MOT-001,Motor Bomba Centrifuga 01,WEG,W22-IR3,15,380,28,1750,Linha A - Setor 1,2021-03-15
+MOT-002,Motor Compressor de Ar,WEG,W22-IR3,22,380,42,1750,Sala de Maquinas,2020-08-10
+MOT-003,Motor Esteira Transportadora,SIEMENS,1LE0,7.5,380,15,1755,Linha B - Esteira 02,2022-01-20
+MOT-004,Motor Ventilador Exaustor,ABB,M3BP,11,440,20,1760,Galpao Pintura,2021-11-05
+MOT-005,Motor Bomba Centrifuga 02,WEG,W22-IR3,15,380,28,1750,Linha A - Setor 2,2023-02-28

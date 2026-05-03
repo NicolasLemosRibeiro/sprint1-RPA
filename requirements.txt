@@ -1,0 +1,17 @@
+# Core
+pandas==2.2.2
+SQLAlchemy==2.0.30
+pydantic==2.7.1
+
+# RPA / Orquestração
+APScheduler==3.10.4
+watchdog==4.0.1
+
+# Logging
+loguru==0.7.2
+
+# Configuração
+python-dotenv==1.0.1
+
+# Testes
+pytest==8.2.1

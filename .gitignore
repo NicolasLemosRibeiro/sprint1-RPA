@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Banco de dados (gerado em runtime)
+db/*.db
+db/*.db-journal
+
+# Logs (gerados em runtime)
+logs/*.log
+
+# Dados em processamento (gerados em runtime)
+data/inbox/*.csv
+data/inbox/*.json
+data/processed/*.csv
+data/processed/*.json
+data/error/*.csv
+data/error/*.json
+
+# Mantém as pastas no Git
+!data/inbox/.gitkeep
+!data/processed/.gitkeep
+!data/error/.gitkeep
+!db/.gitkeep
+!logs/.gitkeep
+
+# Ambiente
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
