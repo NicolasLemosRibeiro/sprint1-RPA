@@ -72,8 +72,8 @@ rpa-motor-monitor/
 ### Com Docker (recomendado)
 
 ```bash
-git clone https://github.com/NicolasLemosRibeiro/rpa-motor-monitor.git
-cd rpa-motor-monitor
+git clone https://github.com/NicolasLemosRibeiro/sprint1-RPA.git
+cd sprint1-RPA
 cp .env.example .env
 docker compose up --build
 ```
